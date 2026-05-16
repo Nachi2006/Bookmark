@@ -1,0 +1,5 @@
+$1aaab869-b722-4498-94a9-5f93c732cf31²ðisbn10 ÿÿÿÿÿÿÿÿÿ*string8title ÿÿÿÿÿÿÿÿÿ*string8 authors ÿÿÿÿÿÿÿÿÿ*string8#
+categories ÿÿÿÿÿÿÿÿÿ*string8"	thumbnail ÿÿÿÿÿÿÿÿÿ*string8'published_year ÿÿÿÿÿÿÿÿÿ*string8'average_rating ÿÿÿÿÿÿÿÿÿ*string8"	num_pages ÿÿÿÿÿÿÿÿÿ*string8&ratings_count ÿÿÿÿÿÿÿÿÿ*string8$description	 ÿÿÿÿÿÿÿÿÿ*string84vector
+ ÿÿÿÿÿÿÿÿÿ*fixed_size_list:float:38408"'
+lance.auto_cleanup.older_than14days"!
+lance.auto_cleanup.interval20
